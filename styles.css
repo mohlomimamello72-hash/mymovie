@@ -1,0 +1,16 @@
+body {
+  background-color: #141414;
+  color: white;
+  margin: 0;
+  padding: 0;
+}
+
+.app-title {
+  font-size: 3rem;
+  font-weight: 800;
+  color: #ff3c3c;
+  letter-spacing: 2px;
+  text-shadow: 0 0 15px rgba(255, 60, 60, 0.6);
+}
+
+
